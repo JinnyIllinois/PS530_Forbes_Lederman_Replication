@@ -14,3 +14,14 @@ Final Paper/
 └── PS530_Forbes_Lederman_Replication/
     └── Forbes_Lederman_Replication_HaejinChoi.R
 ```
+
+## Instruction
+
+Open R or RStudio, set the working directory to the repository folder, and run:
+
+```r
+install.packages(c("haven", "dplyr"))
+source("Forbes_Lederman_Replication_HaejinChoi.R")
+```
+
+Tested using R version 4.6.1.
